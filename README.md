@@ -18,4 +18,4 @@ em squads ágeis. Também desenvolvo projetos próprios e sites para clientes.
 **Frontend:** Angular · React · TypeScript · HTML/CSS
 **Dados & Mensageria:** PostgreSQL · MySQL · MongoDB · SQLite · Kafka
 **Qualidade & DevOps:** Spock · Docker · GitLab CI/CD · Swagger · Git
----
+
