@@ -1,10 +1,10 @@
 # Vinícius Lima
 
-Desenvolvedor Full Stack com foco em backend Java. Bacharel em Ciência da Computação, cursando Banco de Dados.
+Desenvolvedor Full Stack, graduado em Ciência da Computação e cursando Banco de Dados.
 
-Trabalhei na ZG Soluções em sistemas de faturamento hospitalar (integração de operadoras de saúde, conciliação de guias e glosas) com Java, Groovy, Grails e Angular. Hoje desenvolvo sistemas sob medida pela VTECH, como uma plataforma que acompanha mais de 20 fontes públicas de dados e indica licitações para empresas clientes, feita com Java 21, Spring Boot, React e PostgreSQL.
+Trabalhei na ZG Soluções em sistemas corporativos do ciclo hospitalar (faturamento, conciliação de guias e glosas) com Java, Groovy, Grails e Angular. Hoje desenvolvo e comercializo sites e sistemas sob medida pela VTECH.
 
-Aberto a vagas de desenvolvedor Full Stack ou Backend Java, remotas ou híbridas no Rio de Janeiro.
+Aberto a oportunidades como desenvolvedor.
 
 [Currículo online](https://viniciuslima99.github.io) · [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-lima-72453a324) · vinicius.lima9910@gmail.com
 
