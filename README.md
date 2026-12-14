@@ -21,7 +21,7 @@ Em busca de oportunidades em desenvolvimento de software.
 | [Controle de Caixa](https://github.com/ViniciusLima99/react-firebase-controleCaixa) | React, Vite, Firebase, Vitest | Entradas e saídas com lucro, margem e gráfico mensal; tem modo demonstração. |
 | [WebNovel Editor](https://github.com/ViniciusLima99/WebNovelEditor) | React, Express, MySQL, Docker | Editor de capítulos com API REST testada e ambiente em Docker Compose. |
 
-Todos os projetos acima têm testes automatizados rodando no GitHub Actions.
+Os projetos de aplicação têm testes automatizados rodando no GitHub Actions.
 
 ## Stack
 
